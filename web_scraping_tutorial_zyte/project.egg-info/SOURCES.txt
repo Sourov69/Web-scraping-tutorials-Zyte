@@ -1,0 +1,13 @@
+setup.py
+project.egg-info/PKG-INFO
+project.egg-info/SOURCES.txt
+project.egg-info/dependency_links.txt
+project.egg-info/entry_points.txt
+project.egg-info/top_level.txt
+web_scraping_tutorial_zyte/__init__.py
+web_scraping_tutorial_zyte/items.py
+web_scraping_tutorial_zyte/middlewares.py
+web_scraping_tutorial_zyte/pipelines.py
+web_scraping_tutorial_zyte/settings.py
+web_scraping_tutorial_zyte/spiders/__init__.py
+web_scraping_tutorial_zyte/spiders/books_toscrape_com.py
